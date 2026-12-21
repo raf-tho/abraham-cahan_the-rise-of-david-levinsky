@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<se-lint-ignore>
+	<file path="chapter-7-8.xhtml">
+		<ignore code="t-003">
+			<line>36</line>
+			<reason>Quote does close later on the line.</reason>
+		</ignore>
+		<ignore code="y-019">
+			<line>36</line>
+			<reason>There are two opening quotes and two closing quotes on this line</reason>
+		</ignore>
+	</file>
+</se-lint-ignore>
