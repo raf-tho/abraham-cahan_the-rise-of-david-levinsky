@@ -60,14 +60,17 @@
 		<dc:subject id="subject-10">Lower East Side (New York, N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008116089</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:genre">Fiction</meta>
+		<meta property="schema:abstract">A Russian Jew recounts his life from his childhood as a poor kid in Russia, to the present as a rich man in America.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;In this memoir of a fictional Russian Jew, David Levinsky recounts rising from rags to riches from his religious childhood in Russia, to his present life in America during the early 20th century.&lt;/p&gt;
+			&lt;p&gt;While living in the Russian city of Antomir, Levinsky describes growing up in poverty with his mother and studying Talmud. His mother dies while Levinsky is still a teenager, leaving him an orphan.&lt;/p&gt;
+			&lt;p&gt;In 1885, a year after his mother’s death, Levinsky decides to leave Russia to pursue a life in America. Initially working as a peddler and struggling to get by, Levinsky enters the cloak-manufacturing business, eventally making his name in the trade after starting his own company.&lt;/p&gt;
+			&lt;p&gt;&lt;i&gt;The Rise of David Levinsky&lt;/i&gt;, an early work of Jewish immigrant fiction was first published in 1917 and was written by &lt;a href="https://standardebooks.org/ebooks/abraham-cahan"&gt;Abraham Cahan&lt;/a&gt;, who himself was born in the Russian Empire and emigrated to America in 1882.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/2803</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://archive.org/details/riseofdavidlevin00caha_0</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Rise_of_David_Levinsky" rel="schema:sameAs"/>
@@ -76,21 +79,21 @@
 		<link href="https://github.com/standardebooks/abraham-cahan_the-rise-of-david-levinsky" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Abraham Cahan</dc:creator>
 		<meta property="file-as" refines="#author">Cahan, Abraham</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="alternate-script" refines="#author">אַבֿרהם קאַהאַן</meta>
 		<link href="https://en.wikipedia.org/wiki/Abraham_Cahan" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n50032832.html" refines="#author" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">Robert Henri</dc:contributor>
+		<meta property="file-as" refines="#artist">Henri, Robert</meta>
+		<link href="https://en.wikipedia.org/wiki/Robert_Henri" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n50037311.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Anonymous</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Anonymous</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Anonymous</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Anonymous</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
